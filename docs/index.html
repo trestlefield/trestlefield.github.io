@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Trestlefield Systems — Cloud &amp; Platform Engineering</title>
-<meta name="description" content="Trestlefield Systems develops cloud infrastructure and Kubernetes incident response tools. Explore KubeBlackbox, platform designs and recovery procedures.">
+<title>Trestlefield Systems | IT Operations &amp; Support Software</title>
+<meta name="description" content="Explore KubeBlackbox for Kubernetes incident investigation and the planned AI Help Desk for small businesses and nonprofits from Trestlefield Systems.">
 <meta name="theme-color" content="#091423">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="site.css">
@@ -13,33 +13,50 @@
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="mark.svg" width="52" height="52" alt=""><span>Trestlefield <b>Systems</b></span></a>
-<nav aria-label="Main"><a href="#engineering">Engineering</a><a href="#project">KubeBlackbox</a><a href="#about">About</a></nav>
+<nav aria-label="Main"><a href="#products">Products</a><a href="#engineering">Engineering</a><a href="#about">About</a></nav>
 <a class="outside" href="https://github.com/trestlefield">GitHub <span aria-hidden="true">↗</span></a>
 </div></header>
 <main id="main">
 <div class="hero"><div class="wrap intro">
 <div class="lead">
-<p class="label">Cloud &amp; platform engineering</p>
-<h1>Infrastructure<br>that holds up<br><em>under pressure.</em></h1>
-<p class="summary">Trestlefield Systems builds software that helps engineering teams investigate Kubernetes failures and restore cloud services.</p>
-<div class="actions"><a class="primary" href="#project">Explore KubeBlackbox <span aria-hidden="true">↓</span></a><a class="text" href="kubeblackbox-demo/">Run the demo <span aria-hidden="true">↗</span></a></div>
+<p class="label">IT operations &amp; support</p>
+<h1>Engineering<br>technology that<br>keeps organizations<br><em>running.</em></h1>
+<p class="summary">Trestlefield Systems builds software for IT operations. Explore KubeBlackbox for Kubernetes incident response and the planned AI Help Desk for small businesses and nonprofits.</p>
+<div class="actions"><a class="primary" href="#products">Explore products <span aria-hidden="true">↓</span></a><a class="text" href="kubeblackbox-demo/">Try KubeBlackbox <span aria-hidden="true">↗</span></a></div>
 </div>
 <figure><img src="bridge.svg" alt="Technical drawing of a steel railway trestle spanning a valley" width="760" height="600"><figcaption>Fig. 01 &nbsp; / &nbsp; Trestle structure</figcaption></figure>
 </div></div>
+<section class="wrap catalog" id="products" aria-labelledby="products-title">
+<p class="label">Trestlefield Systems</p><h2 id="products-title">Products</h2>
+<div class="product-links">
+<a href="#project"><small>Interactive demo</small><h3>KubeBlackbox <span aria-hidden="true">↓</span></h3><p>Investigate Kubernetes incidents after the affected workloads are gone.</p></a>
+<a href="#ai-help-desk"><small>Planned product</small><h3>AI Help Desk <span aria-hidden="true">↓</span></h3><p>Guided IT troubleshooting for small businesses and nonprofits without dedicated support staff.</p></a>
+</div></section>
+<section class="project" id="project"><div class="wrap">
+<div><p class="label">Kubernetes · Demo available</p><h2>KubeBlackbox</h2>
+<p>KubeBlackbox preserves a timeline of deployment changes, container failures and recovery events so engineers can investigate after the affected pods are gone.</p>
+<p>In the interactive demo, a rollout cuts memory by 75% and changes the application image. A container fails 24 seconds later. Explore three simulated incidents and see how missing evidence changes the diagnosis.</p>
+<div class="actions"><a class="primary" href="kubeblackbox-demo/">Launch incident replay ↗</a><a href="engineering.html#incident">Read the case study →</a></div></div>
+<a class="preview" href="kubeblackbox-demo/"><img src="replay.png" alt="Open the KubeBlackbox replay showing a checkout service memory failure and incident timeline" loading="lazy"></a>
+</div></section>
+<section class="wrap support" id="ai-help-desk">
+<div><p class="label">Planned product</p><h2>AI Help Desk</h2>
+<p>When the office printer stops working or email won’t sync, small organizations often have no dedicated IT specialist to call.</p>
+<p>Trestlefield Systems plans to build an AI assistant that guides staff through one check at a time, explains what each result means and helps them decide when to call for support.</p>
+<p>Planned topics include printers, internet and Wi-Fi connections, email and Microsoft 365 apps. AI Help Desk is not yet available.</p></div>
+<div class="example"><small>Example conversation · Concept</small>
+<p class="ask">“The printer is online, but my document won’t print.”</p>
+<p class="reply">“Can anyone else print to it? That will help narrow down whether the problem is on your computer or affects the whole office.”</p>
+<p class="ask">“My coworker can print.”</p>
+<p class="reply">“Let’s check which printer your document went to. What name do you see in the print window?”</p></div>
+</section>
 <section id="engineering" class="wrap">
-<p class="label">Engineering</p>
+<p class="label">KubeBlackbox</p>
 <h2>Platform engineering</h2>
 <div class="columns">
 <article><small>01 / AWS &amp; Terraform</small><h3>Cloud infrastructure</h3><p>Terraform defines the private Amazon EKS network, audit logging and storage for each environment.</p><a href="engineering.html#infrastructure">Read the design notes →</a></article>
 <article><small>02 / DevSecOps</small><h3>Secure delivery</h3><p>The test pipeline scans container images and verifies their signatures. It also checks that verification fails when the signing key is wrong.</p><a href="engineering.html#delivery">Review the verification test →</a></article>
 <article><small>03 / Kubernetes</small><h3>Reliability &amp; recovery</h3><p>The recovery runbook covers volume failure, database restoration and the checks that confirm the recorder is collecting events again.</p><a href="engineering.html#recovery">Explore recovery criteria →</a></article>
-</div></section>
-<section class="project" id="project"><div class="wrap">
-<div><p class="label">Incident investigation</p><h2>KubeBlackbox</h2>
-<p>KubeBlackbox preserves a timeline of deployment changes, container failures and recovery events so engineers can investigate after the affected pods are gone.</p>
-<p>In the interactive demo, a rollout cuts memory by 75% and changes the application image. A container fails 24 seconds later. Explore three simulated incidents and see how missing evidence changes the diagnosis.</p>
-<div class="actions"><a class="primary" href="kubeblackbox-demo/">Launch incident replay ↗</a><a href="engineering.html#incident">Read the case study →</a></div></div>
-<a class="preview" href="kubeblackbox-demo/"><img src="replay.png" alt="Open the KubeBlackbox replay showing a checkout service memory failure and incident timeline" loading="lazy"></a>
 </div></section>
 <section class="wrap evidence" id="permissions">
 <p class="label">Access controls</p><h2>What can the recorder access?</h2>
@@ -52,7 +69,9 @@
 </div><div class="actions"><a href="engineering.html#access">How access was tested →</a><a href="engineering.html#delivery">Delivery safeguards →</a></div>
 </section>
 <section id="about" class="wrap"><div><p class="label">About</p><h2>Trestlefield Systems</h2></div>
-<div><p>A trestle supports the track above it. The name Trestlefield Systems reflects a similar role in cloud operations, where the infrastructure beneath an application determines what engineers can see and recover when it fails.</p><p>That principle guides the design of KubeBlackbox. The recorder can observe a rollout without changing it. The engineering notes explain how the access checks work and what the results establish.</p><a href="engineering.html#incident">Explore the engineering notes →</a></div></section>
+<div><p>Trestlefield Systems is the software company behind KubeBlackbox and the planned AI Help Desk. The focus is on helping people decide what to check next when something stops working.</p>
+<p>For a platform engineer, the answer might be in a deployment timeline. For a nonprofit employee, it might start with finding out whether a coworker can still get online.</p>
+<a href="https://www.linkedin.com/company/trestlefield-systems/">Trestlefield Systems on LinkedIn ↗</a></div></section>
 </main>
 <footer><div class="wrap bar"><a class="brand" href="#top"><img width="40" height="40" src="mark.svg" alt="">Trestlefield Systems</a><a href="#top">Back to top ↑</a></div></footer>
 </body></html>
