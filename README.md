@@ -1,7 +1,9 @@
 # Trestlefield Systems
 
-[Visit Trestlefield Systems](https://trestlefield.github.io/) · [Investigate an incident](https://trestlefield.github.io/kubeblackbox-demo/) · [Inspect the platform](https://github.com/trestlefield/kubeblackbox-platform)
+[Website](https://trestlefield.github.io/) · [KubeBlackbox replay](https://trestlefield.github.io/kubeblackbox-demo/) · [Engineering notes](https://trestlefield.github.io/engineering.html)
 
-Company website published from `main /docs` with GitHub Pages. Open `docs/index.html` directly in a browser for a local preview. The page uses native disclosure controls, system fonts and local assets. It has no client-side scripts or analytics.
+This repository publishes the Trestlefield Systems website from `main /docs`. Open `docs/index.html` locally to preview it. Run `node draw.mjs` to regenerate the trestle drawing.
 
-Run `node draw.mjs` to regenerate the trestle drawing. The incident preview comes from the [synthetic replay repository](https://github.com/trestlefield/kubeblackbox-demo).
+The replay displays precomputed synthetic examples. Its browser controls work offline. The recorder, diagnostic engine, deployment configuration and infrastructure tests are maintained separately.
+
+The replay includes its original MIT license notice in the HTML. That notice applies to the included MIT material.
