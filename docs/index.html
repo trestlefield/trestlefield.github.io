@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Trestlefield Systems — Cloud &amp; Platform Engineering</title>
-<meta name="description" content="Explore cloud infrastructure, secure delivery and Kubernetes reliability through an interactive incident investigation and tested platform designs.">
+<meta name="description" content="Trestlefield Systems develops cloud infrastructure and Kubernetes incident response tools. Explore KubeBlackbox, platform designs and recovery procedures.">
 <meta name="theme-color" content="#091423">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="site.css">
@@ -21,23 +21,23 @@
 <div class="lead">
 <p class="label">Cloud &amp; platform engineering</p>
 <h1>Infrastructure<br>that holds up<br><em>under pressure.</em></h1>
-<p class="summary">I build tools that help engineering teams investigate outages, control deployment access and recover cloud services.</p>
+<p class="summary">Trestlefield Systems builds software that helps engineering teams investigate Kubernetes failures and restore cloud services.</p>
 <div class="actions"><a class="primary" href="#project">Explore KubeBlackbox <span aria-hidden="true">↓</span></a><a class="text" href="https://trestlefield.github.io/kubeblackbox-demo/">Run the demo <span aria-hidden="true">↗</span></a></div>
 </div>
 <figure><img src="bridge.svg" alt="Technical drawing of a steel railway trestle spanning a valley" width="760" height="600"><figcaption>Fig. 01 &nbsp; / &nbsp; Trestle structure</figcaption></figure>
 </div></div>
 <section id="engineering" class="wrap">
 <p class="label">Engineering</p>
-<h2>How the platform works</h2>
+<h2>Platform engineering</h2>
 <div class="columns">
-<article><small>01 / AWS &amp; Terraform</small><h3>Cloud infrastructure</h3><p>Model a private Amazon EKS deployment. Compare the network layout, audit logs and recovery requirements for staging and production.</p><a href="https://github.com/trestlefield/kubeblackbox-platform/blob/main/docs/decisions.md">Read the design decisions ↗</a></article>
-<article><small>02 / DevSecOps</small><h3>Secure delivery</h3><p>Trace a container from build to signature verification. See how the test pipeline rejects an image verified with the wrong key.</p><a href="https://github.com/trestlefield/kubeblackbox-platform/blob/main/tests/supply-chain.sh">Inspect the pipeline test ↗</a></article>
-<article><small>03 / Kubernetes</small><h3>Reliability &amp; recovery</h3><p>Follow the recovery procedure for a failed storage volume. Check the restored database and confirm that new observations are arriving.</p><a href="https://github.com/trestlefield/kubeblackbox-platform/blob/main/docs/recovery.md">Open the runbook ↗</a></article>
+<article><small>01 / AWS &amp; Terraform</small><h3>Cloud infrastructure</h3><p>Terraform defines the private Amazon EKS network, audit logging and storage for each environment.</p><a href="https://github.com/trestlefield/kubeblackbox-platform/blob/main/docs/decisions.md">Read the design decisions ↗</a></article>
+<article><small>02 / DevSecOps</small><h3>Secure delivery</h3><p>The test pipeline scans container images and verifies their signatures. It also checks that verification fails when the signing key is wrong.</p><a href="https://github.com/trestlefield/kubeblackbox-platform/blob/main/tests/supply-chain.sh">Inspect the pipeline test ↗</a></article>
+<article><small>03 / Kubernetes</small><h3>Reliability &amp; recovery</h3><p>The recovery runbook covers volume failure, database restoration and the checks that confirm the recorder is collecting events again.</p><a href="https://github.com/trestlefield/kubeblackbox-platform/blob/main/docs/recovery.md">Open the runbook ↗</a></article>
 </div></section>
 <section class="project" id="project"><div class="wrap">
-<div><p class="label">Featured project</p><h2>KubeBlackbox</h2>
-<p>A deployment cuts memory by 75% and changes the application image. Twenty-four seconds later, Kubernetes kills a container. Which change caused the failure?</p>
-<p>Investigate three incidents using synthetic data. Remove rollout history or recovery events and see which conclusions the remaining evidence supports.</p>
+<div><p class="label">Incident investigation</p><h2>KubeBlackbox</h2>
+<p>KubeBlackbox preserves a timeline of deployment changes, container failures and recovery events so engineers can investigate after the affected pods are gone.</p>
+<p>In the interactive demo, a rollout cuts memory by 75% and changes the application image. A container fails 24 seconds later. Explore three simulated incidents and see how missing evidence changes the diagnosis.</p>
 <div class="actions"><a class="primary" href="https://trestlefield.github.io/kubeblackbox-demo/">Launch incident replay ↗</a><a href="https://github.com/trestlefield/kubeblackbox-demo">Source code ↗</a></div></div>
 <a class="preview" href="https://trestlefield.github.io/kubeblackbox-demo/"><img src="replay.png" alt="Open the KubeBlackbox replay showing a checkout service memory failure and incident timeline" loading="lazy"></a>
 </div></section>
@@ -52,7 +52,7 @@
 </div><div class="actions"><a href="https://github.com/trestlefield/kubeblackbox-platform/blob/main/probe/check.mjs">Inspect the probe ↗</a><a href="https://github.com/trestlefield/kubeblackbox-platform/actions/workflows/verify.yml">View CI runs ↗</a></div>
 </section>
 <section id="about" class="wrap"><div><p class="label">About</p><h2>Trestlefield Systems</h2></div>
-<div><p>Trestlefield Systems is my independent engineering portfolio. My 12+ years in IT span support, operations, QA, .NET development, cloud modernization and cyber operations.</p><p>I’ve led an observability migration across Kubernetes clusters and automated AWS provisioning with Terraform. The public projects here use synthetic incidents, real Kubernetes tests and a simulated AWS provider.</p><a href="https://github.com/trestlefield/kubeblackbox-platform">Explore the platform repository ↗</a></div></section>
+<div><p>A trestle supports the track above it. The name Trestlefield Systems reflects a similar role in cloud operations, where the infrastructure beneath an application determines what engineers can see and recover when it fails.</p><p>That principle guides the design of KubeBlackbox. The recorder can observe a rollout without changing it, and the public test suite lets engineering teams verify that boundary for themselves.</p><a href="https://github.com/trestlefield/kubeblackbox-platform">View the platform on GitHub ↗</a></div></section>
 </main>
 <footer><div class="wrap bar"><a class="brand" href="#top"><img width="40" height="40" src="mark.svg" alt="">Trestlefield Systems</a><a href="#top">Back to top ↑</a></div></footer>
 </body></html>
