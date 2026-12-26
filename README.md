@@ -13,7 +13,11 @@
 
 Cloudflare Pages serves the website from the `trestlefield-systems` project. Open `site/index.html` locally to preview it. Run `node draw.mjs` to regenerate the trestle drawing.
 
-To publish a new release, commit the website changes, run `git archive --format=zip -o ../trestlefield-public.zip HEAD:site` and upload that ZIP as a production deployment in Cloudflare Pages. GitHub pushes only publish the redirects in `docs/` for visitors with old links.
+## Publishing
+
+Push changes under `site/` to `main` to publish automatically. [Publish company website](https://github.com/trestlefield/trestlefield.github.io/actions/workflows/website.yml) checks the files, uploads only `site/` to Cloudflare Pages and checks both public homepages. Deployment workflow and tool updates also trigger a release. GitHub Pages serves the legacy redirects in `docs/`.
+
+To retry, use **Run workflow** on `main`. To roll back, revert the website commit on `main`. The `website-production` GitHub environment supplies `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (Cloudflare Pages Edit). Keep both values out of the repository.
 
 The replay displays precomputed synthetic examples. Its browser controls work offline. The recorder, diagnostic engine, deployment configuration and infrastructure tests are maintained separately.
 

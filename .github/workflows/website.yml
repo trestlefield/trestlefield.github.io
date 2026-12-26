@@ -1,0 +1,61 @@
+name: Publish company website
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/website.yml', '.github/deploy/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: company-website-production
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'trestlefield/trestlefield.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: website-production
+      url: https://trestlefieldsystems.com
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check static site
+        run: |
+          set -eu
+          for file in index.html engineering.html kubeblackbox-demo/index.html site.css mark.svg bridge.svg replay.png; do
+            test -s "site/$file" || { echo "Missing or empty $file"; exit 1; }
+          done
+          if find site \( -type l -o -name '.*' -o -name '_worker.js' -o -name '*.pem' -o -name '*.key' \) -print -quit | grep -q .; then
+            echo "Unexpected file in static site"
+            exit 1
+          fi
+      - name: Install locked deployment tools
+        working-directory: .github/deploy
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Publish static files to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          : "${CLOUDFLARE_API_TOKEN:?Missing Cloudflare Pages token}"
+          : "${CLOUDFLARE_ACCOUNT_ID:?Missing Cloudflare account ID}"
+          .github/deploy/node_modules/.bin/wrangler pages deploy site \
+            --project-name trestlefield-systems --branch main --commit-hash "$GITHUB_SHA"
+      - name: Verify public website
+        run: |
+          for host in trestlefieldsystems.com www.trestlefieldsystems.com; do
+            for attempt in {1..12}; do
+              if curl -fsS --max-time 10 "https://$host/?release=$GITHUB_SHA" -o "$RUNNER_TEMP/home" && diff -q --strip-trailing-cr site/index.html "$RUNNER_TEMP/home"; then
+                break
+              fi
+              if [ "$attempt" = 12 ]; then echo "Homepage mismatch on $host"; exit 1; fi
+              sleep 5
+            done
+          done
