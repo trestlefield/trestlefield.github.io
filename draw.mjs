@@ -74,4 +74,4 @@ for(const [x,y,s,label] of [[320,194,-1,'01   DECK'],[525,186,-1,'02   TRUSS'],[
   line([[x,y],[x+52*s,v],[x+135*s,v]],aqua,1)
   svg+=`<circle cx="${x}" cy="${y}" r="8" fill="${dark}" stroke="${aqua}"/><circle cx="${x}" cy="${y}" r="3" fill="${aqua}"/><text x="${x+92*s}" y="${v-10}" fill="${aqua}" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="1">${label}</text>`
 }
-writeFileSync('docs/bridge.svg',svg+'</svg>\n')
+writeFileSync('site/bridge.svg',svg+'</svg>\n')
