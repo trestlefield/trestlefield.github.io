@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tadge | AI help desk for small businesses and nonprofits · Trestlefield Systems</title>
+<meta name="description" content="Try three interactive Tadge examples. See how employees troubleshoot IT problems, control Windows checks and prepare an email for their IT provider. In private testing.">
+<meta name="theme-color" content="#091423">
+<link rel="canonical" href="https://trestlefieldsystems.com/tadge/">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="tadge.css">
+<script defer src="examples.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="../"><img src="../mark.svg" width="52" height="52" alt=""><span>Trestlefield <b>Systems</b></span></a>
+  <nav aria-label="Tadge"><a href="#demo">Examples</a><a href="#how">How it works</a><a href="#privacy">Privacy</a></nav>
+  <a class="outside" href="../#products">All products <span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="main">
+<section class="hero" aria-labelledby="headline"><div class="wrap showcase">
+  <div class="pitch">
+    <div class="identity"><img src="assistant.svg" alt="" width="56" height="51"><span>Tadge</span><small>In private testing</small></div>
+    <h1 id="headline">An AI help desk for teams without <em>in-house IT.</em></h1>
+    <p class="summary">Tadge guides employees at small businesses and nonprofits through everyday tech problems, one step at a time. If they get stuck, their IT provider can pick up where they left off.</p>
+    <div class="actions"><a class="primary try" href="#demo">Try an example ↓</a><a class="primary learn" href="#how">How it works ↓</a><a class="text" href="#handoff">See a support email →</a></div>
+  </div>
+  <div id="demo" class="demo" role="region" aria-label="Interactive troubleshooting examples" tabindex="-1">
+    <div class="demo-head"><h2>Try an example</h2><button id="reset" hidden><span aria-hidden="true">↻</span> Start over</button></div>
+    <div id="scenarios" role="group" aria-label="Choose a problem" hidden>
+      <button data-case="printer" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h1"/></svg>Printer</button>
+      <button data-case="slow" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4m-5 0h10"/></svg>Slow PC</button>
+      <button data-case="email" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</button>
+    </div>
+    <div id="conversation" tabindex="-1" role="group" aria-labelledby="question" aria-describedby="answer">
+      <p class="question" id="question">Everyone else can print at the front desk. Why can’t I?</p>
+      <div class="answer" id="answer"><img src="assistant.svg" width="39" height="36" alt=""><div><b>Tadge</b><p>Your team’s guide says this printer uses the staff Wi-Fi. Which network are you on?</p></div></div>
+      <noscript><p>Guest Wi-Fi can block access to the printer. If you’re authorized, connect to staff Wi-Fi and check the original print job before sending another copy.</p><p>Enable JavaScript to choose a reply or try another example.</p></noscript>
+    </div>
+    <div id="choices" hidden></div>
+    <div class="safe">Simulated examples only. No PC access or email sending.</div>
+  </div>
+</div></section>
+<section class="wrap" id="how" aria-labelledby="guidance">
+  <p class="label">How it works</p>
+  <h2 id="guidance">Start with what went wrong.</h2>
+  <div class="columns">
+    <article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h22a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2H16l-8 5zM10 12h12m-12 5h7"/></svg>
+      <h3>Explain it in plain English</h3>
+      <p>Tell Tadge what happened and what you’ve tried. It uses your answers and your organization’s guides to narrow down the problem. When you say it’s fixed, the conversation can end there.</p></article>
+    <article><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="5" width="28" height="19" rx="3"/><path d="M16 24v4m-6 0h12M6 15h5l3-6 4 11 3-5h5"/></svg>
+      <h3>Check your Windows PC</h3>
+      <p>Choose which PC Health checks to allow, such as memory use or free storage. Review the results before sharing them with Tadge. When your organization allows repairs, you can approve a fix like setting the right default printer.</p></article>
+    <article><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="7" r="4"/><circle cx="7" cy="24" r="4"/><circle cx="25" cy="24" r="4"/><path d="M16 11v5H7v4m9-4h9v4"/></svg>
+      <h3>Learn from the team</h3>
+      <p>With team learning enabled, Tadge can suggest steps that helped coworkers. If several people report similar problems close together, it can flag a possible shared issue before anyone changes shared equipment.</p></article>
+  </div>
+</section>
+<section id="handoff" class="project" aria-labelledby="provider"><div class="wrap">
+  <div><p class="label">Outsourced IT support</p>
+    <h2 id="provider">Give your IT provider a head start.</h2>
+    <p>When you need outside help, Tadge prepares a summary of the problem, the checks you tried and what’s still wrong. Review it, make changes and decide whether to send it from Gmail or Outlook.</p>
+    <a href="#demo">Try a different example ↑</a>
+  </div>
+  <div class="draft">
+    <small>Example draft · Unsent</small>
+    <h3>Front desk printer shows Offline</h3>
+    <p>Hi support team,</p>
+    <p>My coworkers can print, but the front desk printer shows Offline on my PC. I switched from guest Wi-Fi to staff Wi-Fi and checked the print queue. My document is still waiting.</p>
+    <p>Could you help me reconnect to the printer?</p>
+    <p>Thanks,<br>Sam</p>
+  </div>
+</div></section>
+<section class="wrap" id="privacy" aria-labelledby="control">
+  <p class="label">Privacy and control</p>
+  <h2 id="control">You choose what to share.</h2>
+  <div class="results">
+    <details open><summary>What can Tadge check on my PC?</summary><p>The optional Windows companion asks permission for the checks you select. You can skip them and continue in chat. Review the results and choose which ones to share.</p></details>
+    <details><summary>Can Tadge change settings on its own?</summary><p>Organizations can turn off automated repairs. When repairs are available, you review the proposed change and approve it on your PC. Some fixes also support undo.</p></details>
+    <details><summary>What does team learning share with coworkers?</summary><p>Coworkers can see that a step helped others or that similar problems were reported recently. They don’t see your name or chat through team learning. It uses problem and step codes, outcomes, times and internal IDs for up to 30 days. You can opt out and remove your contributions.</p></details>
+    <details><summary>Does Tadge contact our IT provider automatically?</summary><p>No. You can review the draft and remove anything private before opening it in your email app. You choose whether to send it.</p></details>
+  </div>
+</section>
+<div class="wrap availability"><div><small>In private testing</small><h2>Public signup isn’t open yet.</h2></div><a href="#demo" class="primary">Explore the examples ↑</a></div>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="../"><img width="40" height="40" src="../mark.svg" alt="">Trestlefield Systems</a><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>

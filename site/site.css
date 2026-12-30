@@ -99,4 +99,5 @@ summary{font-size:16px;gap:10px}strong{font-size:11px}figcaption{font-size:9px}
 .example p{padding:13px 18px;border-radius:14px;max-width:90%;margin-bottom:0}
 .ask{background:#184147;margin-left:auto;color:#e2fffc}
 .reply{background:#172c42;color:#e3edf8}
+.example a{display:inline-block;margin-top:22px}
 @media(max-width:820px){.product-links,.support{grid-template-columns:1fr;gap:30px}.lead .actions{gap:16px}.lead .summary{font-size:17px}}
