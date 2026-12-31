@@ -1,6 +1,6 @@
-# Trestle Field Systems
+# Trestlefield Systems
 
-**Trestle Field Systems** is a founder-led engineering and technology business focused on cloud infrastructure, DevSecOps, reliability and practical software. Our products include KubeBlackbox for Kubernetes incident investigation and **Tadge**, an AI help desk for small businesses and nonprofits.
+**Trestlefield Systems** is a founder-led engineering and technology business focused on cloud infrastructure, DevSecOps, reliability and practical software. Our products include KubeBlackbox for Kubernetes incident investigation and **Tadge**, an AI help desk for small businesses and nonprofits.
 
 [Company website](https://trestlefieldsystems.com/) · [Engineering notes](https://trestlefieldsystems.com/engineering.html) · [LinkedIn](https://www.linkedin.com/company/trestlefield-systems/)
 
