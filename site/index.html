@@ -1,79 +1,100 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Trestlefield Systems | IT Operations &amp; Support Software</title>
-<meta name="description" content="Explore KubeBlackbox for Kubernetes incident investigation. Tadge, our AI help desk for small businesses and nonprofits, is in private testing.">
-<meta name="theme-color" content="#091423">
-<link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="site.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cloud Engineering, DevSecOps &amp; IT Operations | Trestle Field Systems</title>
+  <meta name="description" content="Principal-led cloud engineering, DevSecOps and reliability services, plus software for Kubernetes incident investigation and IT support.">
+  <meta name="theme-color" content="#091423">
+  <link rel="canonical" href="https://trestlefieldsystems.com/">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="corporate.css">
+  <script src="legacy-links.js" defer></script>
 </head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar">
-<a class="brand" href="#top"><img src="mark.svg" width="52" height="52" alt=""><span>Trestlefield <b>Systems</b></span></a>
-<nav aria-label="Main"><a href="#products">Products</a><a href="#engineering">Engineering</a><a href="#about">About</a></nav>
-<a class="outside" href="https://github.com/trestlefield">GitHub <span aria-hidden="true">↗</span></a>
-</div></header>
-<main id="main">
-<div class="hero"><div class="wrap intro">
-<div class="lead">
-<p class="label">IT operations &amp; support</p>
-<h1>Engineering<br>technology that<br>keeps organizations<br><em>running.</em></h1>
-<p class="summary">KubeBlackbox helps engineers investigate Kubernetes incidents. Tadge helps small businesses and nonprofits solve everyday IT problems and get outside support when they need it.</p>
-<div class="actions"><a class="primary" href="#products">Explore products <span aria-hidden="true">↓</span></a><a class="text" href="kubeblackbox-demo/">Try KubeBlackbox <span aria-hidden="true">↗</span></a></div>
-</div>
-<figure><img src="bridge.svg" alt="Technical drawing of a steel railway trestle spanning a valley" width="760" height="600"><figcaption>Fig. 01 &nbsp; / &nbsp; Trestle structure</figcaption></figure>
-</div></div>
-<section class="wrap catalog" id="products" aria-labelledby="products-title">
-<p class="label">Trestlefield Systems</p><h2 id="products-title">Products</h2>
-<div class="product-links">
-<a href="#project"><small>Interactive demo</small><h3>KubeBlackbox <span aria-hidden="true">↓</span></h3><p>Investigate Kubernetes incidents after the affected workloads are gone.</p></a>
-<a href="tadge/"><small>In private testing</small><h3>Tadge <span aria-hidden="true">→</span></h3><p>Try an interactive example of our AI help desk for teams without in-house IT.</p></a>
-</div></section>
-<section class="project" id="project"><div class="wrap">
-<div><p class="label">Kubernetes · Demo available</p><h2>KubeBlackbox</h2>
-<p>KubeBlackbox preserves a timeline of deployment changes, container failures and recovery events so engineers can investigate after the affected pods are gone.</p>
-<p>In the interactive demo, a rollout cuts memory by 75% and changes the application image. A container fails 24 seconds later. Explore three simulated incidents and see how missing evidence changes the diagnosis.</p>
-<div class="actions"><a class="primary" href="kubeblackbox-demo/">Launch incident replay ↗</a><a href="engineering.html#incident">Read the case study →</a></div></div>
-<a class="preview" href="kubeblackbox-demo/"><img src="replay.png" alt="Open the KubeBlackbox replay showing a checkout service memory failure and incident timeline" loading="lazy"></a>
-</div></section>
-<section class="wrap support" id="ai-help-desk" aria-labelledby="tadge">
-<div><p class="label">In private testing</p><h2 id="tadge">Tadge</h2>
-<p>An AI help desk for small businesses and nonprofits without a dedicated IT department.</p>
-<p>Describe the problem in your own words. Tadge remembers what you’ve tried, draws on your team’s guides and suggests one step at a time. You decide whether to allow a PC check or approve a fix.</p>
-<p>Still stuck? Tadge prepares an email for your IT provider with the problem, the steps you tried and what happened.</p>
-<div class="actions"><a class="primary" href="tadge/">Explore Tadge <span aria-hidden="true">→</span></a><a href="tadge/#privacy">Privacy and control</a></div></div>
-<div class="example"><small>Ask Tadge · Example conversation</small>
-<p class="ask">“The front desk printer works for everyone but me. I’m on guest Wi-Fi. Does that matter?”</p>
-<p class="reply">“Yes. Your office guide says the printer is on the staff network. Switch to staff Wi-Fi and check the printer status. Your document may print on its own, so wait before sending another copy.”</p>
-<p class="ask">“That worked! My document just printed.”</p>
-<p class="reply">“Great, you’re all set. Next time you print at the front desk, use staff Wi-Fi.”</p>
-<a href="tadge/#demo">Try an interactive example →</a></div>
-</section>
-<section id="engineering" class="wrap">
-<p class="label">KubeBlackbox</p>
-<h2>Platform engineering</h2>
-<div class="columns">
-<article><small>01 / AWS &amp; Terraform</small><h3>Cloud infrastructure</h3><p>Terraform defines the private Amazon EKS network, audit logging and storage for each environment.</p><a href="engineering.html#infrastructure">Read the design notes →</a></article>
-<article><small>02 / DevSecOps</small><h3>Secure delivery</h3><p>The test pipeline scans container images and verifies their signatures. It also checks that verification fails when the signing key is wrong.</p><a href="engineering.html#delivery">Review the verification test →</a></article>
-<article><small>03 / Kubernetes</small><h3>Reliability &amp; recovery</h3><p>The recovery runbook covers volume failure, database restoration and the checks that confirm the recorder is collecting events again.</p><a href="engineering.html#recovery">Explore recovery criteria →</a></article>
-</div></section>
-<section class="wrap evidence" id="permissions">
-<p class="label">Access controls</p><h2>What can the recorder access?</h2>
-<p>Explore the results of the Kubernetes permissions test. The probe listed pods in a disposable Kind cluster and asked Kubernetes to check the recorder’s permissions without reading secrets or modifying workloads.</p>
-<div class="results">
-<details open><summary>List pods in its own namespace <strong>Allowed</strong></summary><p>The recorder can observe workload state and correlate pod failures with deployment changes.</p></details>
-<details><summary>Read Kubernetes Secrets <strong>Denied</strong></summary><p>The recorder has no permission to read Secret objects. Its role limits collection to operational resources.</p></details>
-<details><summary>Modify a deployment <strong>Denied</strong></summary><p>The recorder can observe a rollout. Kubernetes rejects requests from the recorder to change the deployment.</p></details>
-<details><summary>List pods in another namespace <strong>Denied</strong></summary><p>The RoleBinding applies within the monitored namespace. Access to a second namespace requires a separate grant.</p></details>
-</div><div class="actions"><a href="engineering.html#access">How access was tested →</a><a href="engineering.html#delivery">Delivery safeguards →</a></div>
-</section>
-<section id="about" class="wrap"><div><p class="label">About</p><h2>Trestlefield Systems</h2></div>
-<div><p>Trestlefield Systems builds KubeBlackbox and Tadge to help people decide what to check next when something stops working.</p>
-<p>For a platform engineer, the answer might be in a deployment timeline. For a nonprofit employee, it might start with finding out whether a coworker can still get online.</p>
-<a href="https://www.linkedin.com/company/trestlefield-systems/">Trestlefield Systems on LinkedIn ↗</a></div></section>
-</main>
-<footer><div class="wrap bar"><a class="brand" href="#top"><img width="40" height="40" src="mark.svg" alt="">Trestlefield Systems</a><a href="#top">Back to top ↑</a></div></footer>
-</body></html>
+<body class="company-page home-page" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="company-header">
+    <div class="shell company-bar">
+      <a class="brand company-brand" href="./" aria-label="Trestle Field Systems, home" aria-current="page">
+        <img src="mark.svg" width="51" height="51" alt="">
+        <span>Trestle Field <b>Systems</b><small>ENGINEERING &amp; TECHNOLOGY</small></span>
+      </a>
+      <nav class="company-nav" aria-label="Main navigation">
+        <a href="services.html">Services</a>
+        <a href="products.html">Products</a>
+        <a href="approach.html">Approach</a>
+        <a href="engineering.html">Engineering</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="button button-outline header-cta" href="contact.html">Contact us <span aria-hidden="true">&nearr;</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="company-hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Cloud engineering &amp; IT operations</p>
+          <h1 id="hero-title">Secure infrastructure.<br>Reliable operations.<br><em>Practical technology.</em></h1>
+          <p class="hero-summary">Trestle Field Systems helps organizations design, secure and operate their technology with clarity. We combine hands-on cloud and DevSecOps engineering with purpose-built software for incident investigation and everyday IT support.</p>
+          <div class="company-actions">
+            <a class="button button-accent" href="contact.html">Discuss your project <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="services.html">Explore capabilities <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note">Principal-led engineering · Based in Nebraska · Remote-first collaboration</p>
+        </div>
+        <div class="hero-visual">
+          <div class="technical-panel">
+            <img src="bridge.svg" alt="Technical illustration of a steel railway trestle, representing the foundations of reliable engineering." width="760" height="600">
+            <div class="technical-caption"><span>Design for reliability</span><span>Architecture · Security · Operations</span></div>
+          </div>
+          <div class="engagement-summary">
+            <h2>From a technical challenge to a clear plan.</h2>
+            <ul>
+              <li>Architecture and implementation recommendations</li>
+              <li>Prioritized risks and practical next steps</li>
+              <li>Documented decisions and operational handoff</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="expertise-strip">
+      <div class="shell expertise-inner">
+        <p>Core engineering disciplines</p>
+        <ul aria-label="Core engineering disciplines">
+          <li>Cloud &amp; Kubernetes</li>
+          <li>Infrastructure as code</li>
+          <li>DevSecOps</li>
+          <li>Site reliability</li>
+          <li>IT automation</li>
+        </ul>
+      </div>
+    </div>
+    <section class="company-section overview-section" aria-labelledby="overview-title">
+      <div class="shell">
+        <div class="section-intro"><div><p class="eyebrow">Explore Trestle Field Systems</p><h2 id="overview-title">Engineering for the systems your organization depends on.</h2></div><p>Learn about our consulting capabilities, software products, and the engineering work behind them.</p></div>
+        <div class="overview-grid">
+          <article class="overview-card" id="services"><h3>Engineering services</h3><p>Cloud infrastructure, secure delivery and reliability engineering, with an agreed scope and practical deliverables.</p><a href="services.html">Explore services <span aria-hidden="true">&rarr;</span></a></article>
+          <article class="overview-card" id="products"><h3>Software products</h3><p id="project">KubeBlackbox captures Kubernetes incident evidence.</p><p id="ai-help-desk"><span id="tadge">Tadge</span> guides employees through everyday IT issues.</p><a href="products.html">Explore products <span aria-hidden="true">&rarr;</span></a></article>
+          <article class="overview-card" id="engineering"><h3>Engineering evidence</h3><p id="permissions">Read the design notes, incident case study, access tests and recovery validation behind KubeBlackbox.</p><a href="engineering.html">Explore engineering <span aria-hidden="true">&rarr;</span></a></article>
+        </div>
+        <div class="overview-links">
+          <a id="approach" class="secondary-link" href="approach.html">How we work &rarr;</a>
+          <a id="about" class="secondary-link" href="about.html">Meet our founder &rarr;</a>
+          <a id="contact" class="secondary-link" href="contact.html">Discuss your project &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="company-footer">
+    <div class="shell footer-grid">
+      <div><a class="brand company-brand footer-brand" href="./"><img src="mark.svg" width="45" height="45" alt=""><span>Trestle Field <b>Systems</b></span></a><p>Cloud engineering, secure delivery and practical IT software.</p></div>
+      <div><h2>Capabilities</h2><a href="services.html">Engineering services</a><a href="approach.html">Our approach</a><a href="engineering.html">Engineering evidence</a></div>
+      <div><h2>Products</h2><a href="products.html#project">KubeBlackbox</a><a href="tadge/">Tadge</a><a href="https://github.com/trestlefield">GitHub</a></div>
+      <div><h2>Company</h2><a href="about.html">Founder &amp; company</a><a href="contact.html">Contact</a><a href="information.html">Website &amp; engagement information</a></div>
+    </div>
+    <div class="shell footer-bottom"><span>&copy; 2026 Trestle Field Systems</span><a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a></div>
+  </footer>
+</body>
+</html>

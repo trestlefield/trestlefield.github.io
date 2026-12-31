@@ -1,22 +1,69 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KubeBlackbox | Engineering notes · Trestlefield Systems</title>
-<meta name="description" content="How KubeBlackbox separates observations from hypotheses, limits access and checks service recovery.">
-<link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="site.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Engineering Evidence &amp; Case Studies | Trestle Field Systems</title>
+  <meta name="description" content="Explore KubeBlackbox design, security permissions, delivery verification, recovery and incident investigation.">
+  <meta name="theme-color" content="#091423">
+  <link rel="canonical" href="https://trestlefieldsystems.com/engineering.html">
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="corporate.css">
+
 </head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar">
-<a class="brand" href="./"><img src="mark.svg" width="52" height="52" alt=""><span>Trestlefield <b>Systems</b></span></a>
-<a class="outside" href="./">Home ↗</a></div></header>
-<main class="wrap notes" id="main">
+<body class="company-page inner-page" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="company-header">
+    <div class="shell company-bar">
+      <a class="brand company-brand" href="./" aria-label="Trestle Field Systems, home">
+        <img src="mark.svg" width="51" height="51" alt="">
+        <span>Trestle Field <b>Systems</b><small>ENGINEERING &amp; TECHNOLOGY</small></span>
+      </a>
+      <nav class="company-nav" aria-label="Main navigation">
+        <a href="services.html">Services</a>
+        <a href="products.html">Products</a>
+        <a href="approach.html">Approach</a>
+        <a href="engineering.html" aria-current="page">Engineering</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="button button-outline header-cta" href="contact.html">Contact us <span aria-hidden="true">&nearr;</span></a>
+    </div>
+  </header>
+  <main id="main">
+  <section id="engineering" class="company-section engineering-section" aria-labelledby="engineering-title">
+      <div class="shell">
+        <div class="section-intro">
+          <div><p class="eyebrow">Engineering evidence &amp; insights</p><h1 id="engineering-title">See the decisions behind the technology.</h1></div>
+          <p>Explore the work behind KubeBlackbox. These examples explain the design, test boundaries and operational reasoning, rather than claiming results from customer environments.</p>
+        </div>
+        <div class="evidence-grid">
+          <article class="evidence-card"><span class="category">Cloud architecture</span><h3>Designing for failure</h3><p>How private EKS, Terraform, encrypted storage and infrastructure tests inform the recovery design.</p><a href="engineering.html#infrastructure">Read the design notes <span aria-hidden="true">→</span></a></article>
+          <article class="evidence-card"><span class="category">Secure delivery</span><h3>Verification must fail safely</h3><p>Review image scanning and signature verification, including a negative test using a different signing key.</p><a href="engineering.html#delivery">Review the verification test <span aria-hidden="true">→</span></a></article>
+          <article class="evidence-card"><span class="category">Reliability engineering</span><h3>Recovering the recorder</h3><p>Why a healthy process isn't enough: prove historical data is readable and new events can be collected.</p><a href="engineering.html#recovery">Explore recovery criteria <span aria-hidden="true">→</span></a></article>
+        </div>
+        <div class="proof-grid" id="permissions">
+          <div class="proof-copy">
+            <p class="eyebrow">A concrete security boundary</p>
+            <h3>Read-only access, tested.</h3>
+            <p>A disposable Kubernetes cluster was used to check the recorder's operational permissions. These results describe the test environment; each installation still requires its own access review.</p>
+            <a class="secondary-link" href="engineering.html#access">How the permissions were tested <span aria-hidden="true">→</span></a>
+            <a class="secondary-link" href="https://github.com/trestlefield/kubeblackbox-platform">Inspect public platform examples <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="permission-results">
+            <details open><summary>List pods in its monitored namespace <span class="result allow">Allowed</span></summary><p>Read workload state and correlate signals with deployment changes.</p></details>
+            <details><summary>Read Kubernetes Secrets <span class="result deny">Denied</span></summary><p>The recorder's role is scoped to operational resources.</p></details>
+            <details><summary>Modify a deployment <span class="result deny">Denied</span></summary><p>The recorder can observe a rollout but cannot modify the deployment.</p></details>
+            <details><summary>List pods in another namespace <span class="result deny">Denied</span></summary><p>Another namespace requires a separate access grant.</p></details>
+          </div>
+        </div>
+        <div class="insight-link"><a class="button button-outline" href="#case-studies">View all engineering notes <span aria-hidden="true">→</span></a><a class="secondary-link" href="https://github.com/trestlefield">Trestle Field on GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+    <div class="shell case-study-layout" id="case-studies"><div class="case-studies"><p class="eyebrow">Technical notes</p><h2>Engineering case studies</h2>
 <section id="incident">
 <p class="label">KubeBlackbox / Case study</p>
-<h1>What changed before checkout failed?</h1>
+<h2>What changed before checkout failed?</h2>
 <p class="summary">A synthetic incident illustrates the difference between a recorded failure and a likely cause.</p>
 <div class="actions"><a class="primary" href="kubeblackbox-demo/">Explore the incident →</a></div>
 <h3>What the timeline shows</h3>
@@ -31,7 +78,7 @@
 <h2>Can an observer change the workload?</h2>
 <p>A probe used the recorder’s service account in a disposable Kubernetes cluster. It successfully listed pods in the monitored namespace. Authorization checks showed that the account could neither patch deployments nor read Secrets or list pods in another namespace.</p>
 <p>The probe checked permissions without requesting secret values or changing a running deployment. The result describes the test environment. Each installation needs its own access review.</p>
-<a href="./#permissions">Explore permission results →</a></section>
+<a href="#permissions">Explore permission results →</a></section>
 <section id="infrastructure"><p class="label">Cloud / Design</p>
 <h2>Planning for failure</h2>
 <p>A staging environment can favor lower cost. A production design has to account for the loss of an availability zone and the time needed to bring storage back online. Those priorities shape network redundancy, retention and recovery planning.</p>
@@ -44,7 +91,18 @@
 <h2>Is the recorder collecting again?</h2>
 <p>After storage loss, an application can respond to health checks while its incident timeline stays frozen. Recovery requires two independent observations. The restored history must be readable, and a new event must appear after collection resumes.</p>
 <p>Preserving the original data until both checks pass gives operators a way back if the restored copy fails validation.</p>
-<div class="actions"><a href="kubeblackbox-demo/">Open the replay →</a><a href="./">Return to Trestlefield Systems →</a></div></section>
-</main>
-<footer><div class="wrap bar"><a href="./">Trestlefield Systems</a><a href="#top">Back to top ↑</a></div></footer>
-</body></html>
+<div class="actions"><a href="kubeblackbox-demo/">Open the replay →</a><a href="./">Return to Trestle Field Systems →</a></div></section>
+</div></div>
+    <section class="page-related"><div class="shell related-inner"><div><h2>Have an engineering challenge?</h2><p>Explore our capabilities or reach out to discuss your team's needs.</p></div><div class="company-actions"><a class="button button-accent" href="services.html">Engineering services &rarr;</a><a class="button button-outline" href="contact.html">Contact us &rarr;</a></div></div></section>
+  </main>
+  <footer class="company-footer">
+    <div class="shell footer-grid">
+      <div><a class="brand company-brand footer-brand" href="./"><img src="mark.svg" width="45" height="45" alt=""><span>Trestle Field <b>Systems</b></span></a><p>Cloud engineering, secure delivery and practical IT software.</p></div>
+      <div><h2>Capabilities</h2><a href="services.html">Engineering services</a><a href="approach.html">Our approach</a><a href="engineering.html">Engineering evidence</a></div>
+      <div><h2>Products</h2><a href="products.html#project">KubeBlackbox</a><a href="tadge/">Tadge</a><a href="https://github.com/trestlefield">GitHub</a></div>
+      <div><h2>Company</h2><a href="about.html">Founder &amp; company</a><a href="contact.html">Contact</a><a href="information.html">Website &amp; engagement information</a></div>
+    </div>
+    <div class="shell footer-bottom"><span>&copy; 2026 Trestle Field Systems</span><a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a></div>
+  </footer>
+</body>
+</html>
