@@ -1,0 +1,248 @@
+/* Corporate pages only; the original demo styles remain independent. */
+.company-page{--surface:#102135;--surface-deep:#0b1929;--border:#2b4359;--text:#edf5fb;--sub:#aec2d5;--accent:#70e0d4;--dim:#8da8be;font-size:16px;line-height:1.65;background:#091423;color:var(--text)}
+.company-page .shell{width:min(1240px,calc(100% - 88px));margin-inline:auto;min-width:0}
+.company-page h1,.company-page h2,.company-page h3{font-weight:650;letter-spacing:-.04em;line-height:1.13}
+.company-page h2{font-size:clamp(30px,3.4vw,46px);margin:0}
+.company-page h3{font-size:clamp(21px,2.15vw,27px);margin:0}
+.company-page h4{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:24px 0 9px}
+.company-page a{font-size:inherit}
+.company-page p{color:var(--sub);margin:0}
+.company-page li{color:var(--sub)}
+.company-page .eyebrow{font:600 12px/1.5 "Segoe UI",Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin:0 0 17px}
+.company-header{background:#091423;border-color:var(--border)}
+.company-bar{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:91px;padding-block:14px}
+.company-page .company-brand{flex:none;color:var(--text);font-size:22px;line-height:1.25;font-weight:650;gap:8px;white-space:nowrap}
+.company-page .company-brand:hover{text-decoration:none}
+.company-brand img{display:block;object-fit:contain;margin:0}
+.company-brand b{font-weight:400;color:#d0e2ef}
+.company-brand small{display:block;font:600 9px/1.4 "Segoe UI",sans-serif;letter-spacing:1.4px;color:var(--dim);margin-top:5px}
+.company-page .company-nav{display:flex;gap:clamp(13px,2vw,30px);width:auto;order:initial;justify-content:center;flex-wrap:wrap}
+.company-page .company-nav a{font-size:14px;color:#cbd9e7;white-space:nowrap}
+.company-page .company-nav a:hover{color:var(--accent);text-decoration:none}
+.company-page .button{display:inline-flex;align-items:center;justify-content:center;gap:13px;font-weight:700;font-size:14px;line-height:1.4;text-align:center;padding:13px 19px;border:1px solid transparent;border-radius:5px;min-height:47px;transition:background .15s,border-color .15s,color .15s}
+.company-page .button:hover{text-decoration:none}
+.button span,.secondary-link span{font-size:16px;line-height:1}
+.company-page .button-accent{background:var(--accent);color:#082128;border-color:var(--accent)}
+.company-page .button-accent:hover{background:#a4f9ee;border-color:#a4f9ee}
+.company-page .button-outline{border-color:#47647b;color:var(--text);background:transparent}
+.company-page .button-outline:hover{border-color:var(--accent);color:var(--accent);background:#122a38}
+.company-page .button-quiet{color:var(--text);padding-inline:10px}
+.company-page .button-quiet:hover{color:var(--accent)}
+.header-cta{flex:none}
+.company-page .company-hero{padding:clamp(62px,7vw,100px) 0;background:radial-gradient(ellipse at 80% 33%,#173a47 0%,transparent 51%),linear-gradient(135deg,#091423 30%,#0c2031);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(35px,5vw,70px);align-items:center}
+.hero-grid>*{min-width:0}
+.company-page .hero-copy h1{font-size:clamp(39px,4.2vw,65px);letter-spacing:-.047em;line-height:1.1}
+.hero-copy h1 em{color:var(--accent)}
+.company-page .hero-summary{font-size:clamp(17px,1.45vw,20px);max-width:560px;margin-top:25px;line-height:1.65}
+.company-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:28px}
+.company-page .hero-note{font-size:12px;color:#a6bdce;margin-top:24px}
+.hero-visual{display:grid;gap:13px;align-self:center}
+.technical-panel{position:relative;min-width:0;overflow:hidden;border:1px solid #35536b;border-radius:9px;background:radial-gradient(ellipse at 43% 45%,#17354c,#0b1b2e);box-shadow:0 25px 60px #03091040}
+.technical-panel img{display:block;width:100%;height:auto;max-height:355px;object-fit:contain;aspect-ratio:1.32}
+.technical-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 16px;border-top:1px solid #35536b;color:#9bb7cb;font-size:11px;line-height:1.4;flex-wrap:wrap}
+.technical-caption span:first-child{color:#d7e8f1;font-weight:600}
+.engagement-summary{border:1px solid var(--border);border-radius:9px;background:#0d2030;padding:20px 23px}
+.company-page .engagement-summary h2{font-size:17px;letter-spacing:-.02em;margin:0 0 8px}
+.engagement-summary ul{margin:0;padding-left:18px;font-size:13px}
+.engagement-summary li::marker,.service-card li::marker{color:var(--accent)}
+.expertise-strip{background:#0c1c2c;border-bottom:1px solid var(--border)}
+.expertise-inner{display:flex;align-items:center;justify-content:space-between;gap:22px;padding-block:23px}
+.company-page .expertise-inner>p{font-size:12px;font-weight:650;color:#91aabe;flex:none}
+.expertise-inner ul{display:flex;gap:10px 24px;justify-content:space-between;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.expertise-inner li{font-size:13px;font-weight:600;color:#d0e1ef}
+.company-page .company-section{padding:clamp(58px,7vw,98px) 0;display:block;border-color:var(--border)}
+.section-intro{display:grid;grid-template-columns:1.1fr .8fr;align-items:end;gap:clamp(24px,6vw,94px);margin-bottom:35px}
+.section-intro>p{max-width:490px;font-size:16px;line-height:1.75}
+.company-page article{min-width:0;border:1px solid var(--border);padding:0;border-radius:8px;background:#0d1e30;display:flex;flex-direction:column;overflow:hidden}
+.company-page article a{margin-top:0}
+.service-grid,.evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.company-page .service-card{padding:27px 25px 25px;border-top:2px solid #4b998f}
+.service-card .service-symbol{display:none}
+.company-page .service-card h3{min-height:2.26em;margin-bottom:14px}
+.service-card p,.evidence-card p{font-size:15px;line-height:1.65}
+.service-card ul{margin:0 0 26px;padding-left:18px;font-size:14px}
+.service-card li+li{margin-top:7px}
+.company-page .service-card>a,.company-page .evidence-card>a{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:15px;border-top:1px solid var(--border);font-size:14px;line-height:1.5}
+.company-page .scope-note{font-size:13px;color:#9ab0c4;margin-top:20px}
+.products-section,.engineering-section{background:#0b1929}
+.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}
+.company-page .product-card{background:#102135}
+.product-preview{height:clamp(210px,23vw,290px);overflow:hidden;background:#081321;border-bottom:1px solid var(--border)}
+.kbb-preview{display:flex;align-items:center;padding:20px}
+.kbb-preview a{display:flex;align-items:center;width:100%;height:100%;border-radius:5px;overflow:hidden}
+.kbb-preview img{width:100%;height:100%;object-fit:contain;display:block}
+.company-page .tadge-preview{color:#e4edf6;display:flex;flex-direction:column;gap:10px;padding:20px 26px;justify-content:center;background:linear-gradient(145deg,#0a1827,#153345);text-decoration:none}
+.chat-top{display:flex;gap:10px;align-items:center}
+.chat-top img{flex:none;object-fit:contain}
+.chat-top strong{font:650 16px/1.4 "Segoe UI",sans-serif;letter-spacing:0;text-transform:none;color:#edf5fb;margin:0}
+.chat-top small{display:block;font:12px/1.4 "Segoe UI",sans-serif;letter-spacing:0;text-transform:none;color:#a6bbcc}
+.chat-message{font-size:12.5px;border-radius:7px;padding:9px 12px;line-height:1.5;max-width:89%}
+.user-message{background:#1f4057;align-self:flex-end}
+.assistant-message{background:#143b3c;border:1px solid #2f6869;align-self:flex-start}
+.chat-caption{color:#acd0cc;font-size:11px}
+.product-copy{padding:26px;display:flex;flex-direction:column;flex:1}
+.company-page .product-status{font-size:12px;font-weight:600;color:var(--accent);margin-bottom:9px;display:flex;align-items:center;gap:8px}
+.product-status span{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.company-page .product-status.private{color:#e3c794}
+.product-status.private span{background:#e3c794}
+.company-page .product-copy h3{font-size:31px;margin-bottom:12px}
+.product-copy>p:not(.product-status){font-size:15px;margin-bottom:24px}
+.product-actions{display:flex;gap:12px 19px;align-items:center;flex-wrap:wrap;margin-top:auto}
+.company-page .secondary-link{font-size:14px;font-weight:650;display:inline-flex;align-items:center;gap:8px}
+.process-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0;margin:0;gap:22px}
+.process-grid li{border-top:1px solid #3b6e78;padding:24px 0 0}
+.step-number{font:600 14px/1.4 "Segoe UI",sans-serif;color:var(--accent);display:block;margin-bottom:16px}
+.company-page .process-grid h3{font-size:21px;margin-bottom:11px}
+.process-grid p{font-size:14px}
+.company-page .evidence-card{padding:23px 23px 22px;gap:13px}
+.category{color:#a5c4d9;font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:650}
+.company-page .evidence-card h3{font-size:23px}
+.proof-grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:36px;margin-top:28px;background:#091725;border:1px solid var(--border);padding:34px;border-radius:8px;align-items:center}
+.company-page .proof-copy h3{margin-bottom:12px}
+.proof-copy p:not(.eyebrow){font-size:14px;margin-bottom:15px}
+.proof-copy .secondary-link{display:flex;margin-top:9px}
+.permission-results details{border-color:var(--border)}
+.permission-results details:first-child{border-top:1px solid var(--border)}
+.permission-results summary{padding:12px 0;font-size:14px;gap:10px}
+.permission-results summary:before{font-size:19px}
+.result{margin-left:auto;font-size:11px;letter-spacing:.4px;text-transform:uppercase;font-weight:650;white-space:nowrap}
+.result.allow{color:var(--accent)}
+.result.deny{color:#f2c99a}
+.company-page .permission-results p{font-size:13px;margin:0 0 14px 27px}
+.insight-link{display:flex;gap:25px;align-items:center;flex-wrap:wrap;margin-top:25px}
+.company-page #about{display:block}
+.founder-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:center}
+.founder-profile{padding:28px 30px;background:linear-gradient(135deg,#10253a,#0b1b2c);border:1px solid #38556c;border-radius:8px}
+.founder-mark{margin-bottom:20px;width:76px;height:76px;background:#091b2b;border:1px solid #2b4d65;border-radius:8px;display:grid;place-items:center}
+.founder-mark img{width:58px;height:58px}
+.company-page .founder-profile h2{font-size:38px;white-space:normal}
+.company-page .founder-title{font-size:14px;margin-top:14px;margin-bottom:22px}
+.company-page .founder-story h3{font-size:30px;margin-bottom:17px}
+.company-page .founder-story p+p{margin-top:16px}
+.contact-section{background:radial-gradient(ellipse at 15% 70%,#16413f,#102737 49%,#102336)}
+.contact-grid{display:grid;grid-template-columns:1fr .72fr;gap:60px;align-items:center}
+.company-page .contact-grid h2{font-size:clamp(36px,4vw,52px);margin:0 0 19px}
+.contact-grid>div:first-child>p:last-child{font-size:18px;max-width:510px}
+.contact-panel{padding:27px;background:#0c1b29;border:1px solid #38566a;border-radius:8px}
+.company-page .contact-panel h3{font-size:22px;margin-bottom:12px}
+.contact-panel>p{font-size:14px;margin-bottom:20px}
+.contact-panel>.button{width:100%}
+.contact-panel .secondary-link{display:flex;justify-content:center;margin-top:17px}
+.company-page .contact-note{font-size:12px;margin:18px 0 0;padding-top:15px;border-top:1px solid var(--border)}
+.company-footer{background:#081320;border:0}
+.footer-grid{display:grid;grid-template-columns:1.25fr .85fr .7fr .95fr;gap:28px;padding:45px 0 30px}
+.company-page .footer-brand{white-space:normal;font-size:18px;margin-left:-6px}
+.footer-grid p{font-size:13px;max-width:230px;margin-top:8px}
+.company-page .footer-grid h2{font-size:13px;letter-spacing:.03em;margin:7px 0 10px;color:#e4eef7}
+.footer-grid>div:not(:first-child)>a{display:block;font-size:13px;color:#abc1d3;line-height:1.4;margin:11px 0}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid var(--border);padding:19px 0 24px;font-size:12px;color:#92aabd}
+.company-page .footer-bottom a{font-size:12px;color:#9cb2c6}
+.info-content{max-width:780px;padding:65px 0 80px}
+.company-page .info-content h1{font-size:clamp(36px,5vw,57px);margin-bottom:20px}
+.company-page .info-content>section{padding:32px 0;border:0;border-top:1px solid var(--border);margin-top:28px}
+.company-page .info-content h2{font-size:28px;margin:0 0 13px}
+.company-page .info-content p+p{margin-top:13px}
+@media(max-width:1100px){
+ .company-page .shell{width:calc(100% - 56px)}
+ .company-bar{gap:15px}
+ .company-page .company-brand{font-size:19px}
+ .company-brand img{width:43px;height:43px}
+ .company-page .company-nav{gap:16px}
+ .company-page .company-nav a{font-size:13px}
+ .hero-grid{grid-template-columns:1.1fr .9fr;gap:30px}
+ .expertise-inner{flex-wrap:wrap;gap:10px}
+ .expertise-inner ul{justify-content:flex-start}
+}
+@media(max-width:850px){
+ .company-page .shell{width:calc(100% - 40px)}
+ .company-bar{flex-wrap:wrap;padding:15px 0 14px;min-height:0;gap:12px}
+ .company-page .company-nav{order:3;width:100%;justify-content:flex-start;gap:8px 21px;padding-top:12px;border-top:1px solid var(--border)}
+ .company-page .company-nav a{font-size:14px}
+ .hero-grid,.section-intro,.proof-grid,.founder-grid,.contact-grid{grid-template-columns:1fr;gap:24px}
+ .company-page .hero-copy h1{font-size:clamp(38px,7vw,59px)}
+ .company-page .company-hero{padding:51px 0}
+ .hero-visual{max-width:640px;width:100%}
+ .section-intro{align-items:start;margin-bottom:27px}
+ .service-grid,.evidence-grid{grid-template-columns:1fr;gap:14px}
+ .company-page .service-card h3{min-height:0}
+ .process-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+ .product-grid{gap:14px}
+ .product-preview{height:245px}
+ .company-page .tadge-preview{padding:12px}
+ .chat-message{max-width:100%;font-size:12px}
+ .product-copy{padding:20px}
+ .footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:590px){
+ .company-page .shell{width:calc(100% - 32px)}
+ .company-page .company-brand{font-size:17px;gap:5px}
+ .company-brand img{width:36px;height:36px}
+ .company-brand small{font-size:8px;letter-spacing:.7px}
+ .company-page .header-cta{padding:9px 11px;min-height:40px;font-size:12px;gap:6px}
+ .company-page .company-nav{gap:9px 16px}
+ .company-page .company-nav a{font-size:13px}
+ .company-page .hero-copy h1{font-size:clamp(31px,8.25vw,47px)}
+ .company-page .hero-summary{font-size:17px}
+ .company-actions{gap:8px 10px}
+ .company-page .button-quiet{padding-inline:3px}
+ .company-page .hero-note{font-size:12px}
+ .technical-caption{padding:10px 12px}
+ .engagement-summary{padding:18px}
+ .expertise-inner ul{gap:8px 17px}
+ .product-grid{grid-template-columns:1fr}
+ .product-preview{height:245px}
+ .company-page .tadge-preview{padding:16px 20px}
+ .company-page .service-card,.company-page .evidence-card{padding:23px}
+ .proof-grid{padding:21px}
+ .permission-results summary{font-size:12px}
+ .result{font-size:10px}
+ .process-grid{gap:22px 18px}
+ .company-page .process-grid h3{font-size:19px}
+ .founder-profile,.contact-panel{padding:23px}
+ .footer-grid{gap:24px 16px}
+}
+@media(max-width:359px){
+ .company-bar{gap:8px}
+ .company-page .company-brand{font-size:15px}
+ .company-brand img{width:31px;height:31px}
+ .company-page .header-cta{font-size:11px;padding:8px}
+ .company-page .hero-copy h1{font-size:30px}
+ .process-grid,.footer-grid{grid-template-columns:1fr}
+}
+
+
+/* Separate corporate pages and reusable navigation. */
+.company-page{min-height:100vh;display:flex;flex-direction:column}
+.company-page>main{flex:1;min-width:0}
+.company-page .company-nav a[aria-current="page"]{color:var(--accent);text-underline-offset:7px;text-decoration:underline;text-decoration-thickness:2px}
+.company-page .header-cta[aria-current="page"]{color:var(--accent);border-color:var(--accent)}
+.company-page .inner-page h1{font-size:clamp(36px,4.3vw,57px)}
+.company-page.inner-page .company-section h1{font-size:clamp(36px,4.2vw,57px);line-height:1.12;letter-spacing:-.045em;margin:0}
+.company-page.inner-page .contact-grid h1{margin-bottom:20px}
+.company-page.inner-page .founder-profile h1{font-size:clamp(35px,3.6vw,46px);overflow-wrap:normal}
+.company-page.inner-page .section-intro{align-items:center;padding-bottom:8px}
+.company-page .overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.company-page .overview-card{padding:27px;border-top:2px solid #4b998f;gap:14px}
+.company-page .overview-card p{font-size:15px}
+.company-page .overview-card a{margin-top:auto;padding-top:14px;border-top:1px solid var(--border);font-size:14px;display:flex;gap:10px;align-items:center}
+.overview-links{display:flex;flex-wrap:wrap;gap:20px 30px;margin-top:26px}
+.company-page .page-related{padding:42px 0;background:#102336;border-color:var(--border)}
+.related-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.company-page .related-inner h2{font-size:clamp(24px,3vw,34px);margin-bottom:9px}
+.related-inner .company-actions{margin:0;flex-shrink:0}
+.case-study-layout{padding-top:62px;padding-bottom:62px}
+.case-studies{max-width:850px}
+.company-page .case-studies>h2{margin-bottom:26px}
+.company-page .case-studies>section{padding:35px 0;border-top:1px solid var(--border);border-bottom:0}
+.company-page .case-studies>section h2{font-size:clamp(28px,3vw,38px);margin:0 0 16px}
+.company-page .case-studies>section h3{font-size:23px;margin:25px 0 10px}
+.company-page .case-studies>section p+p{margin-top:16px}
+.company-page .case-studies>section p.label{color:var(--accent);margin-bottom:13px}
+.company-page .case-studies .summary{margin:0;width:100%;max-width:100%;font-size:18px}
+.company-page .case-studies .actions{margin:20px 0}
+.company-page .case-studies>section>a{display:inline-block;margin-top:15px}
+@media(max-width:1100px){.company-page .company-nav{gap:13px}.company-page .company-brand{font-size:18px}}
+@media(max-width:850px){.company-page .company-nav{gap:8px 21px}.company-page .overview-grid{grid-template-columns:1fr}.related-inner{align-items:flex-start;flex-direction:column}.related-inner .company-actions{flex-shrink:1}.case-study-layout{padding:42px 0}}
+@media(max-width:590px){.company-page .company-nav{gap:8px 15px}.company-page .company-brand{font-size:16px}.company-page .overview-card{padding:22px}.company-page .company-nav a{font-size:12px}}
+@media(max-width:359px){.company-page .company-brand{font-size:14px}.company-page .header-cta{font-size:10px;padding-inline:7px}}
